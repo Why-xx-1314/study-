@@ -1,0 +1,10 @@
+segment,gas_threshold_percent,gas_basis,alternative_t_CH4_per_million_barrels_oil_if_no_gas_sent_to_sale
+Onshore petroleum and natural gas production,0.20,sent to sale from facility,10
+Offshore petroleum and natural gas production,0.20,sent to sale from facility,10
+Onshore petroleum and natural gas gathering and boosting,0.05,sent to sale from or through facility,
+Onshore natural gas processing,0.05,sent to sale from or through facility,
+Liquefied natural gas storage,0.05,sent to sale from or through facility,
+Liquefied natural gas import and export equipment,0.05,sent to sale from or through facility,
+Onshore natural gas transmission compression,0.11,sent to sale from or through facility,
+Underground natural gas storage,0.11,sent to sale from or through facility,
+Onshore natural gas transmission pipeline,0.11,sent to sale from or through facility,
